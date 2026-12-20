@@ -1,5 +1,6 @@
 # Unreleased
 
+- fix typos in CLI help, log messages, wiki page metadata and README
 - scraper will fail when there are too many errors while retrieving xblocks
 - move all inline Javascript to standalone files to comply with some CSP
 - no more retry for login + HTTP errors

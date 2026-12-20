@@ -26,7 +26,7 @@ Make sure that you have `python3`, `unzip`, `ffmpeg`, `wget`, `jpegoptim`, `gifs
 You must be enrolled into the mooc you want to offline. Ensure that you do not open the openedx instance in the browser with the same account while the scraper runs. Also, this scraper must be used only with a MOOC with a free license. 
 
 #### Setup the package
-One can eaisly install the PyPI version but let's setup the source version. Firstly, clone this repository and install the package as given below.
+One can easily install the PyPI version but let's setup the source version. Firstly, clone this repository and install the package as given below.
 
 ```bash
 pip3 install -r requirements.txt

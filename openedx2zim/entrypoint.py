@@ -15,7 +15,7 @@ def main():
 
     parser.add_argument(
         "--course-url",
-        help="URL of the course you wnat to scrape",
+        help="URL of the course you want to scrape",
         required=True,
     )
 
@@ -211,7 +211,7 @@ def main():
 
     parser.add_argument(
         "--watcher-min-ratio",
-        help="Minimum ratio of resources processed successfully. If ratio is below this threshold, the scrapper will stop.",
+        help="Minimum ratio of resources processed successfully. If ratio is below this threshold, the scraper will stop.",
         type=float,
         default=0.9,
     )
