@@ -9,7 +9,7 @@ from ..utils import jinja, prepare_url, get_back_jumps
 
 class DragAndDropV2(
     BaseXblock
-):  # IMPROVEMENT We can only see it, not interracting with it
+):  # IMPROVEMENT We can only see it, not interact with it
     def __init__(
         self, xblock_json, relative_path, root_url, xblock_id, descendants, scraper
     ):

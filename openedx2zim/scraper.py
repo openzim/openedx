@@ -582,7 +582,7 @@ class Openedx2Zim:
             concurrent.futures.wait(fs, return_when=concurrent.futures.ALL_COMPLETED)
 
         if BaseXblock.too_many_failures():
-            logger.error("Stopping scrapper because too many errors occured while getting content")
+            logger.error("Stopping scraper because too many errors occurred while getting content")
             if self.debug:
                 print("Xblock download failure details:", file=sys.stderr)
                 json.dump(BaseXblock.watcher.failed_xblocks, sys.stderr, indent=4)

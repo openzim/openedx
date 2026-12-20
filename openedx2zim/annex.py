@@ -56,7 +56,7 @@ class MoocForum:
             if len(categories) == 0:
                 soup = BeautifulSoup(
                     good_content.text, "lxml"
-                )  # On Fun plateform, categorie list is in script with id thread-list-template
+                )  # On Fun platform, category list is in script with id thread-list-template
                 categories = soup.find_all(
                     "li", attrs={"class": "forum-nav-browse-menu-item"}
                 )
@@ -367,7 +367,7 @@ class MoocWiki:
                     "text"
                 ] = """<div><h1 class="page-header">Permission Denied</h1><p class="alert denied">Sorry, you don't have permission to view this page.</p></div>"""
                 self.wiki_data[url]["title"] = "Permission Denied | Wiki"
-                self.wiki_data[url]["last-modif"] = "Unknow"
+                self.wiki_data[url]["last-modif"] = "Unknown"
                 self.wiki_data[url]["children"] = []
 
             # find new url of wiki in the list children page
